@@ -1,25 +1,25 @@
 class Skillsniff < Formula
   desc "Command-line interface for skillsniff"
   homepage "https://github.com/Haikeysgit/skillsniff"
-  version "0.1.4"
+  version "0.1.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.4/skillsniff-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "d4fc1cf3b24968847ee7b76546d7cf11d025f29242f09bc7c6bc1ff61eb0f201"
+      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.5/skillsniff-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "6e268fca9ad99b2f6b0658305ce5565e726626d4416563c2473be3d2c4de30eb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.4/skillsniff-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "6508edd752940defe96a7af16bd0a3351d07b61e27ce8b669772481ceb15fa17"
+      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.5/skillsniff-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "b492f4dfd23fefa20320b3d0ad1b01c159330f86746e786edc01a1be8d0ed70c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.4/skillsniff-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "8aa4edbd235a31f666dbae6b3a5ff3851095cbe4298fb35a3662cc780fb71971"
+      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.5/skillsniff-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "83157b350c65fa1e419dfb90962e0d01acc7c1fb32ea441573321419b5445d69"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.4/skillsniff-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "e663196f1e06706320c5f7e6f1347760ad22b1eb85bf94d5bc6208ed6d326597"
+      url "https://github.com/Haikeysgit/skillsniff/releases/download/v0.1.5/skillsniff-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "d9cf3b7101305de54a78b66f7bc6f90fe775014b855ad5de7c46eda9cb29499d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
